@@ -1,0 +1,369 @@
+
+
+
+
+
+.hero-section {
+  background:rgb(123, 67, 27);
+  padding: 80px 0;
+}
+
+.hero-title {
+  font-size: 52px;
+  font-weight: 800;
+  color: white;
+}
+
+.hero-text {
+  color:white;
+  margin: 20px 0;
+}
+.hero-head{
+  color: #f7f7f7;
+}
+.hero-btn {
+  background: #1c3426;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 30px;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 420px;
+}
+
+
+
+
+
+
+
+
+.home-features {
+  padding: 60px 20px;
+  background-color: #f5efe6;
+  text-align: center;
+}
+
+.home-features .section-title {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #3b2e2a;
+}
+
+.home-features .section-subtitle {
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  font-size: 16px;
+  color: #5a4e48;
+}
+
+.features-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.feature-item {
+  width: 150px;
+}
+
+.feature-icon {
+  font-size: 36px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.feature-item h4 {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: #3b2e2a;
+}
+
+.feature-item p {
+  font-size: 14px;
+  color: #5a4e48;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+
+.coffee-section {
+  display: grid;
+  grid-template-columns: repeat(4, 2fr);
+  gap: 16px;
+  padding: 20px;
+}
+
+.coffee-card {
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.coffee-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.coffee-card span {
+  position: absolute;
+  bottom: 12px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  background: rgba(0,0,0,0.4);
+  padding: 6px 0;
+}
+
+/* ✅ Mobile responsive */
+@media (max-width: 768px) {
+  .coffee-section {
+    grid-template-columns: repeat(4, 2fr);
+  }
+
+  .coffee-card img {
+    height: 160px;
+  }
+}
+
+@media (max-width: 480px) {
+  .coffee-section {
+    grid-template-columns: 2fr;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.categories {
+  padding: 40px 16px;
+  text-align: center;
+}
+
+.categories h2 {
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+
+.category-card {
+  background: #f7f7f7;
+  border-radius: 12px;
+}
+
+
+.category-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.category-card p {
+  margin-top: 14px;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+  
+
+
+
+
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #f5efe6;
+  color: #3b2e2a;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.about-title {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.about-subtitle {
+  font-size: 16px;
+  color: #5a4e48;
+  margin-bottom: 40px;
+}
+
+.about-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 30px;
+}
+
+.about-item {
+  width: 220px;
+}
+
+.about-icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.about-item h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.about-item p {
+  font-size: 14px;
+  color: #5a4e48;
+}
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.footer {
+    background-color:rgb(242, 150, 84);
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-around;
+    max-width: 1000px;
+    margin: auto;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 6px;
+}
+
+.footer-col ul li a {
+    color: black;
+    text-decoration: underline;
+}
+
+.footer-col ul li a:hover {
+    color:black;
+    background-color: rgb(43, 144, 226);
+    padding: 3px;
+    border-radius:2px;
+}
+
+@media (max-width: 768px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    header h2 {
+        font-size:5px;
+    }
+
+    .menu {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .head-href {
+        padding: 8px;
+    }
+
+    .footer {
+        font-size:10px;
+    }
+}
